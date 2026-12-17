@@ -52,8 +52,6 @@ Predefender is not meant to be a generic cyber security blog. It is a place for 
 
 ## Disclaimer
 
-{{% notice warning %}}
 All opinions expressed here are my own and do not represent the views of my past, current, or future employers.
 
 I do not accept unsolicited requests related to my employers through LinkedIn, e-mail, social media, or other channels. Such requests may be declined without notice.
-{{% /notice %}}
