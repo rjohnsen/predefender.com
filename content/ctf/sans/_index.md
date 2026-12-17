@@ -11,3 +11,4 @@ The SANS Holiday Hack Challenge is an annual cybersecurity event featuring inter
 
 * [2024 writeup](https://hhc2024.predefender.com/)
 * [2025 writeup](https://hhc2025.predefender.com/)
+* [2026 writeup](https://hhc2026.predefender.com/)

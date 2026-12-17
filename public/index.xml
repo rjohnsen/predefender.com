@@ -2,38 +2,38 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Predefender</title>
-    <link>https://predefender.com/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on Predefender</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sat, 18 Jan 2025 14:09:39 +0100</lastBuildDate>
-    <atom:link href="https://predefender.com/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Silverplatter</title>
-      <link>https://predefender.com/ctf/tryhackme/silverplatter/</link>
+      <link>http://localhost:1313/ctf/tryhackme/silverplatter/</link>
       <pubDate>Sat, 18 Jan 2025 14:09:39 +0100</pubDate>
-      <guid>https://predefender.com/ctf/tryhackme/silverplatter/</guid>
-      <description>Revised Date Author Comment 18.01.2025 Roger Johnsen Article added Introduction Think you&amp;rsquo;ve got what it takes to outsmart the Hack Smarter Security team? They claim to be unbeatable, and now it&amp;rsquo;s your chance to prove them wrong. Dive into their web server, find the hidden flags, and show the world your elite hacking skills. Good luck, and may the best hacker win! But beware, this won&amp;rsquo;t be a walk in the digital park.</description>
+      <guid>http://localhost:1313/ctf/tryhackme/silverplatter/</guid>
+      <description>&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Revised Date&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Author&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Comment&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;18.01.2025&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Roger Johnsen&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Article added&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;em&gt;Think you&amp;rsquo;ve got what it takes to outsmart the Hack Smarter Security team? They claim to be unbeatable, and now it&amp;rsquo;s your chance to prove them wrong. Dive into their web server, find the hidden flags, and show the world your elite hacking skills. Good luck, and may the best hacker win!&#xA;But beware, this won&amp;rsquo;t be a walk in the digital park. Hack Smarter Security has fortified the server against common attacks and their password policy requires passwords that have not been breached (they check it against the rockyou.txt wordlist - that&amp;rsquo;s how &amp;lsquo;cool&amp;rsquo; they are). The hacking gauntlet has been thrown, and it&amp;rsquo;s time to elevate your game. Remember, only the most ingenious will rise to the top.&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Light</title>
-      <link>https://predefender.com/ctf/tryhackme/light/</link>
+      <link>http://localhost:1313/ctf/tryhackme/light/</link>
       <pubDate>Sat, 18 Jan 2025 09:36:24 +0100</pubDate>
-      <guid>https://predefender.com/ctf/tryhackme/light/</guid>
-      <description>Revised Date Author Comment 19.01.2025 Roger Johnsen Article added Introduction I am working on a database application called Light! Would you like to try it out? If so, the application is running on port 1337. You can connect to it using nc 10.10.147.110 1337 You can use the username smokey in order to get started.&#xA;Note: Please allow the service 2 - 3 minutes to fully start before connecting to it.</description>
+      <guid>http://localhost:1313/ctf/tryhackme/light/</guid>
+      <description>&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Revised Date&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Author&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Comment&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;19.01.2025&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Roger Johnsen&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Article added&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;em&gt;I am working on a database application called Light! Would you like to try it out?&#xA;If so, the application is running on port 1337. You can connect to it using nc 10.10.147.110 1337&#xA;You can use the username smokey in order to get started.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;Note: Please allow the service 2 - 3 minutes to fully start before connecting to it.&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>curriculum vitae</title>
-      <link>https://predefender.com/about/cv/</link>
+      <link>http://localhost:1313/about/cv/</link>
       <pubDate>Sun, 12 Jan 2025 08:13:26 +0100</pubDate>
-      <guid>https://predefender.com/about/cv/</guid>
-      <description>Roger Cato Bergheim Johnsen Lead Security Architect - Threat Informed Defense&#xA;Location: Kongsvinger &amp;amp; Oslo, Norway&#xA;Birth: 1982&#xA;Summary Roger is a cybersecurity leader and practitioner with broad experience across Security Operations, threat hunting, penetration testing, and software development. He currently serves as Lead Security Architect – Threat Informed Defense at Orkla IT, where he designs secure architectures, builds detection capabilities, and mentors teams in SOC, threat intelligence, and vulnerability management.</description>
+      <guid>http://localhost:1313/about/cv/</guid>
+      <description>&lt;h1 id=&#34;roger-cato-bergheim-johnsen&#34;&gt;Roger Cato Bergheim Johnsen&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Lead Security Architect | Threat-Informed Defence | Security Operations&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Location&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Email&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Phone&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Kongsvinger &amp;amp; Oslo, Norway&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;mailto:rogercbjohnsen@gmail.com&#34;&gt;rogercbjohnsen@gmail.com&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;+47 918 00 451&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;LinkedIn&lt;/strong&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;Website&lt;/strong&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://www.linkedin.com/in/rogerjohnsen&#34;&gt;linkedin.com/in/rogerjohnsen&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://predefender.com&#34;&gt;predefender.com&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;professional-summary&#34;&gt;Professional Summary&lt;/h2&gt;&#xA;&lt;p&gt;I have worked with technology and security for more than twenty years. I started as a software developer and moved through application security, penetration testing, vulnerability management, SOC operations, threat hunting, security leadership and architecture.&lt;/p&gt;&#xA;&lt;p&gt;The common thread is practical security and curiosity. I want to know what an attacker can actually do, what we can observe and what we are able to detect and respond to. Controls and architecture are useful, but I care about whether the capability can be demonstrated in practice.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Malware That Wasnt</title>
-      <link>https://predefender.com/articles/the-malware-that-wasnt/</link>
+      <link>http://localhost:1313/articles/the-malware-that-wasnt/</link>
       <pubDate>Sun, 29 Dec 2024 10:37:22 +0100</pubDate>
-      <guid>https://predefender.com/articles/the-malware-that-wasnt/</guid>
+      <guid>http://localhost:1313/articles/the-malware-that-wasnt/</guid>
       <description>This article explores my journey of reverse engineering a mysterious malware sample, from initial analysis to uncovering its hidden operations.</description>
     </item>
   </channel>

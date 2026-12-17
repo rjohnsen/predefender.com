@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>About on Predefender</title>
-    <link>https://predefender.com/about/</link>
+    <link>http://localhost:1313/about/</link>
     <description>Recent content in About on Predefender</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 12 Jan 2025 08:13:26 +0100</lastBuildDate>
-    <atom:link href="https://predefender.com/about/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/about/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>curriculum vitae</title>
-      <link>https://predefender.com/about/cv/</link>
+      <link>http://localhost:1313/about/cv/</link>
       <pubDate>Sun, 12 Jan 2025 08:13:26 +0100</pubDate>
-      <guid>https://predefender.com/about/cv/</guid>
-      <description>Roger Cato Bergheim Johnsen Lead Security Architect - Threat Informed Defense&#xA;Location: Kongsvinger &amp;amp; Oslo, Norway&#xA;Birth: 1982&#xA;Summary Roger is a cybersecurity leader and practitioner with broad experience across Security Operations, threat hunting, penetration testing, and software development. He currently serves as Lead Security Architect – Threat Informed Defense at Orkla IT, where he designs secure architectures, builds detection capabilities, and mentors teams in SOC, threat intelligence, and vulnerability management.</description>
+      <guid>http://localhost:1313/about/cv/</guid>
+      <description>&lt;h1 id=&#34;roger-cato-bergheim-johnsen&#34;&gt;Roger Cato Bergheim Johnsen&lt;/h1&gt;&#xA;&lt;p&gt;&lt;strong&gt;Lead Security Architect | Threat-Informed Defence | Security Operations&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Location&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Email&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Phone&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Kongsvinger &amp;amp; Oslo, Norway&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;mailto:rogercbjohnsen@gmail.com&#34;&gt;rogercbjohnsen@gmail.com&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;+47 918 00 451&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;LinkedIn&lt;/strong&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;strong&gt;Website&lt;/strong&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://www.linkedin.com/in/rogerjohnsen&#34;&gt;linkedin.com/in/rogerjohnsen&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://predefender.com&#34;&gt;predefender.com&lt;/a&gt;&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;professional-summary&#34;&gt;Professional Summary&lt;/h2&gt;&#xA;&lt;p&gt;I have worked with technology and security for more than twenty years. I started as a software developer and moved through application security, penetration testing, vulnerability management, SOC operations, threat hunting, security leadership and architecture.&lt;/p&gt;&#xA;&lt;p&gt;The common thread is practical security and curiosity. I want to know what an attacker can actually do, what we can observe and what we are able to detect and respond to. Controls and architecture are useful, but I care about whether the capability can be demonstrated in practice.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
