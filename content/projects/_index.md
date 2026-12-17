@@ -10,7 +10,7 @@ weight = 3
 
 Sentifender Lexica Detectica is a Streamlit app that offers an overview of tables in Microsoft Sentinel and Defender, complete with pivot points between the tables and Kusto pivot examples. By using this tool you will get a better understanding on how you can move between the various tables.
 
-[Sentifender Lexica Detectica is available here](https://rjohnsen-sentifender-lexica-detectica-sentifender-t721cz.streamlit.app/)
+[Sentifender Lexica Detectica is available here](https://sentifender.streamlit.app)
 
 ## Threat Hunting
 
@@ -18,7 +18,7 @@ Sentifender Lexica Detectica is a Streamlit app that offers an overview of table
 
 My notebook on threat uunting. this page serves as a compendium of my insights into threat uunting, presented in book format. After years of establishing SOC departments for several Norwegian cybersecurity companies, while actively working as a threat hunter, I’ve chosen to share my notes and reflections on the craft of threat hunting. I believe it’s time to impart my perspective to empower SOC analysts to start as effective threat hunters from the outset.
 
-[threat huntbook by Predefender is available here](https://huntbook.predefender.com/)
+[threat huntbook by Predefender is available here](https://huntbook.predefender.com)
 
 ### Threat Hunting Workstation
 
