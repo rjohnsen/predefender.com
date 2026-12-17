@@ -12,7 +12,7 @@ Sentifender Lexica Detectica is a Streamlit app that offers an overview of table
 
 [Sentifender Lexica Detectica is available here](https://rjohnsen-sentifender-lexica-detectica-sentifender-t721cz.streamlit.app/)
 
-## Threat uunting
+## Threat Hunting
 
 ### Threat Huntbook by Predefender
 
